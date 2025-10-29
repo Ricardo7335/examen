@@ -1,0 +1,14 @@
+
+{% extends "base.html" %}
+
+{% block title %}Resultado{% endblock %}
+
+{% block content %}
+<h2>Tu gasto energético estimado es:</h2>
+<div class="alert alert-success">
+    <strong>{{ gasto  round(2) }} kcal/día</strong>
+</div>
+<a href="/" class="btn btn-secondary">Volver</a>
+{% endblock %}
+
+

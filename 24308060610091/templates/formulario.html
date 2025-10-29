@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Formulario{% endblock %}
+{% block content %}
+
+<h2>Calculadora de Gasto Energético</h2>
+<form action="/" method="POST">
+  <div class="mb-3">
+    <label for="peso" class="form-label">Peso (kg)</label>
+    <input type="password" class="form-control" id="peso" name="peso">
+  </div>
+
+  <div class="mb-3">
+    <label for="altura" class="form-label">Altura</label>
+    <input type="password" class="form-control" id="altura" name="altura">
+  </div>
+
+  <div class="mb-3">
+    <label for="edad" class="form-label">Edad</label>
+    <input type="password" class="form-control" id="edad" name="edad">
+  </div>
+
+  <div class="mb-3">
+    <label for="nivel" class="form-label">Nivel de actividad</label>
+    <select class="form-select" id="nivel" name="nivel" required>
+      <option value="Nada">Nada</option>
+      <option value="Poco">1-2 días por semana</option>
+      <option value="Medio">4-5 días por semana</option>
+      <option value="Alto">Todos los días</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="genero" class="form-label">Género</label>
+    <select class="form-select" id="genero" name="genero" required>
+      <option value="masculino">Masculino</option>
+      <option value="femenino">Femenino</option>
+    </select>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Calcular</button>
+</form>
+
+{% endblock %}
